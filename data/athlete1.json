@@ -1,7 +1,7 @@
 {
   "name": "מקסים רפופורט",
   "profile_image": "images/athlete1_profile.jpg",
-  "last_sync": "2026-11-30T08:01:43Z",
+  "last_sync": "2026-11-30T09:31:36Z",
   "workouts": [
     {
       "id": "25241597807",
@@ -25,6 +25,14 @@
       "z3": "8:00",
       "z4": "50:47",
       "z5": "0:00",
+      "pa_hr": null,
+      "pace_cv": 2.7,
+      "dps_cv": 2.6,
+      "hr_z1": 0,
+      "hr_z2": 0,
+      "hr_z3": 0,
+      "hr_z4": 100,
+      "hr_z5": 0,
       "wind_kmh": 7.3,
       "wind_dir_deg": 121,
       "wind_dir_he": "דרום-מזרח",
@@ -33,15 +41,7 @@
       "wave_height_m": 0.5,
       "wave_period_s": 4.7,
       "wave_dir_deg": 298,
-      "wave_dir_he": "צפון-מערב",
-      "hr_z1": 0,
-      "hr_z2": 0,
-      "hr_z3": 0,
-      "hr_z4": 100,
-      "hr_z5": 0,
-      "pa_hr": null,
-      "pace_cv": 2.7,
-      "dps_cv": 2.6
+      "wave_dir_he": "צפון-מערב"
     },
     {
       "id": "25221614115",
