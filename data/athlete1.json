@@ -1,7 +1,7 @@
 {
   "name": "מקסים רפופורט",
   "profile_image": "images/athlete1_profile.jpg",
-  "last_sync": "2026-12-02T09:31:39Z",
+  "last_sync": "2026-12-03T08:01:42Z",
   "workouts": [
     {
       "id": "25241597807",
@@ -8832,16 +8832,16 @@
         "tsb": -19.1
       },
       {
-        "date": "02.12.2026",
-        "ctl": 64.9,
-        "atl": 64.0,
-        "tsb": 0.8
+        "date": "03.12.2026",
+        "ctl": 63.3,
+        "atl": 54.9,
+        "tsb": 8.4
       }
     ],
     "current": {
-      "ctl": 64.9,
-      "atl": 64.0,
-      "tsb": 0.8
+      "ctl": 63.3,
+      "atl": 54.9,
+      "tsb": 8.4
     }
   },
   "races": [
