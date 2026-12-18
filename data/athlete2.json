@@ -1,8 +1,39 @@
 {
   "name": "ויקטור מורטוב",
   "profile_image": "images/athlete2_profile.jpg",
-  "last_sync": "2026-12-17T09:32:51Z",
+  "last_sync": "2026-12-18T08:02:58Z",
   "workouts": [
+    {
+      "id": "25430653745",
+      "date": "18.12.2026",
+      "start_hour": 6,
+      "type": "טמפו",
+      "workout_name": "",
+      "location": "נחל",
+      "lat": 32.10101963952184,
+      "lon": 34.777520410716534,
+      "distance": 8.52,
+      "duration": "1:07:56",
+      "dur_sec": 4076,
+      "avg_speed": 7.5,
+      "max_speed": 11.1,
+      "avg_hr": 137,
+      "max_hr": 163,
+      "spm": 35,
+      "spm_max": 50,
+      "dps": 3.69,
+      "z3": "57:36",
+      "z4": "2:27",
+      "z5": "0:04",
+      "hr_z1": 0,
+      "hr_z2": 0,
+      "hr_z3": 0,
+      "hr_z4": 100,
+      "hr_z5": 0,
+      "pa_hr": null,
+      "pace_cv": 8.3,
+      "dps_cv": 8.3
+    },
     {
       "id": "25368908344",
       "date": "12.12.2026",
@@ -8609,16 +8640,16 @@
         "tsb": 11.1
       },
       {
-        "date": "17.12.2026",
-        "ctl": 55.0,
-        "atl": 26.7,
-        "tsb": 28.3
+        "date": "18.12.2026",
+        "ctl": 58.4,
+        "atl": 51.1,
+        "tsb": 7.3
       }
     ],
     "current": {
-      "ctl": 55.0,
-      "atl": 26.7,
-      "tsb": 28.3
+      "ctl": 58.4,
+      "atl": 51.1,
+      "tsb": 7.3
     }
   },
   "races": [
