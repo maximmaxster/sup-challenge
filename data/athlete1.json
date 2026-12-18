@@ -1,7 +1,7 @@
 {
   "name": "מקסים רפופורט",
   "profile_image": "images/athlete1_profile.jpg",
-  "last_sync": "2026-12-18T08:01:36Z",
+  "last_sync": "2026-12-18T09:31:37Z",
   "workouts": [
     {
       "id": "25431005068",
@@ -25,14 +25,14 @@
       "z3": "10:54",
       "z4": "24:53",
       "z5": "0:00",
+      "pa_hr": null,
+      "pace_cv": 12.0,
+      "dps_cv": 11.1,
       "hr_z1": 0,
       "hr_z2": 0,
       "hr_z3": 0,
       "hr_z4": 100,
-      "hr_z5": 0,
-      "pa_hr": null,
-      "pace_cv": 12.0,
-      "dps_cv": 11.1
+      "hr_z5": 0
     },
     {
       "id": "25368858095",
