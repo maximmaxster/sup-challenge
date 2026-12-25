@@ -1,7 +1,7 @@
 {
   "name": "ויקטור מורטוב",
   "profile_image": "images/athlete2_profile.jpg",
-  "last_sync": "2026-12-25T08:03:04Z",
+  "last_sync": "2026-12-25T09:33:06Z",
   "workouts": [
     {
       "id": "25498695255",
@@ -25,6 +25,14 @@
       "z3": "42:04",
       "z4": "0:23",
       "z5": "0:00",
+      "pa_hr": 6.6,
+      "pace_cv": 2.8,
+      "dps_cv": 3.7,
+      "hr_z1": 0,
+      "hr_z2": 0,
+      "hr_z3": 0,
+      "hr_z4": 100,
+      "hr_z5": 0,
       "wind_kmh": 4.9,
       "wind_dir_deg": 197,
       "wind_dir_he": "דרום",
@@ -33,15 +41,7 @@
       "wave_height_m": 0.46,
       "wave_period_s": 6.0,
       "wave_dir_deg": 319,
-      "wave_dir_he": "צפון-מערב",
-      "hr_z1": 0,
-      "hr_z2": 0,
-      "hr_z3": 0,
-      "hr_z4": 100,
-      "hr_z5": 0,
-      "pa_hr": 6.6,
-      "pace_cv": 2.8,
-      "dps_cv": 3.7
+      "wave_dir_he": "צפון-מערב"
     },
     {
       "id": "25479824159",
