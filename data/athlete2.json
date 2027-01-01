@@ -1,7 +1,7 @@
 {
   "name": "ויקטור מורטוב",
   "profile_image": "images/athlete2_profile.jpg",
-  "last_sync": "2026-12-31T09:33:00Z",
+  "last_sync": "2027-01-01T08:03:05Z",
   "workouts": [
     {
       "id": "25507083350",
@@ -8864,16 +8864,16 @@
         "tsb": -45.1
       },
       {
-        "date": "31.12.2026",
-        "ctl": 68.1,
-        "atl": 64.8,
-        "tsb": 3.3
+        "date": "01.01.2027",
+        "ctl": 66.5,
+        "atl": 55.6,
+        "tsb": 10.9
       }
     ],
     "current": {
-      "ctl": 68.1,
-      "atl": 64.8,
-      "tsb": 3.3
+      "ctl": 66.5,
+      "atl": 55.6,
+      "tsb": 10.9
     }
   },
   "races": [
